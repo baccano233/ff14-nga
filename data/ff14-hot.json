@@ -1,17 +1,9 @@
 {
   "success": true,
   "source": "https://bbs.nga.cn/thread.php?fid=-362960",
-  "lastUpdated": "2026-12-05T12:21:21.810Z",
+  "lastUpdated": "2026-12-05T20:45:24.970Z",
   "count": 20,
   "posts": [
-    {
-      "title": "[安科]失忆芝诺斯在某处做冒险者是否搞错了什么~长草期的佐斯去交界地旅行",
-      "tid": 44588478,
-      "link": "https://bbs.nga.cn/read.php?tid=44588478",
-      "replies": 1727,
-      "author": "异瞳之观测者",
-      "lastPost": 0
-    },
     {
       "title": "[记录贴] 开个帖子记录一下剧情",
       "tid": 40038249,
@@ -32,8 +24,32 @@
       "title": "[集中][7.5-8.0前]交友/导师/通讯贝/萌新招待集中帖(单开贴无理由锁定)",
       "tid": 46663508,
       "link": "https://bbs.nga.cn/read.php?tid=46663508",
-      "replies": 807,
+      "replies": 808,
       "author": "PirateSlime",
+      "lastPost": 0
+    },
+    {
+      "title": "[记录]狒相关乱七八糟的综合记录",
+      "tid": 45996085,
+      "link": "https://bbs.nga.cn/read.php?tid=45996085",
+      "replies": 510,
+      "author": "异瞳之观测者",
+      "lastPost": 0
+    },
+    {
+      "title": "[自记]鸟区艾欧泽亚行迹",
+      "tid": 42746566,
+      "link": "https://bbs.nga.cn/read.php?tid=42746566",
+      "replies": 295,
+      "author": "泠峰峰峰",
+      "lastPost": 0
+    },
+    {
+      "title": "[卧槽恶俗啊安科][随时提桶]远敏们似乎是在做各职业风俗评鉴指南的样子",
+      "tid": 47472831,
+      "link": "https://bbs.nga.cn/read.php?tid=47472831",
+      "replies": 282,
+      "author": "人造花",
       "lastPost": 0
     },
     {
@@ -48,15 +64,31 @@
       "title": "盗火 8.0零式招募坦克 ，近战， 远敏， 治疗四个位置队员。6=2",
       "tid": 47477282,
       "link": "https://bbs.nga.cn/read.php?tid=47477282",
-      "replies": 219,
+      "replies": 220,
       "author": "艾斯丁Astin",
+      "lastPost": 0
+    },
+    {
+      "title": "堆堆 大概是什么都有的自嗨楼？",
+      "tid": 45027959,
+      "link": "https://bbs.nga.cn/read.php?tid=45027959",
+      "replies": 212,
+      "author": "盐巴寒",
+      "lastPost": 0
+    },
+    {
+      "title": "[同人创作] 你可能不认识我但是你说不定看过我画的阿卡狄亚同人",
+      "tid": 45073918,
+      "link": "https://bbs.nga.cn/read.php?tid=45073918",
+      "replies": 165,
+      "author": "水白巴",
       "lastPost": 0
     },
     {
       "title": "[氵一贴]有些好奇大家选择现在住的这个房子的理由",
       "tid": 48022645,
       "link": "https://bbs.nga.cn/read.php?tid=48022645",
-      "replies": 148,
+      "replies": 150,
       "author": "fffxiaohe",
       "lastPost": 0
     },
@@ -64,16 +96,8 @@
       "title": "什么时候把卖卤味写黄雯的那些也杀了",
       "tid": 48033756,
       "link": "https://bbs.nga.cn/read.php?tid=48033756",
-      "replies": 147,
+      "replies": 148,
       "author": "#anony_2222ecb1057fd97413b654ba0de98d72",
-      "lastPost": 0
-    },
-    {
-      "title": "[记录氵] [回忆贴] 我玩国际服完全出自自愿(迫真)",
-      "tid": 46601882,
-      "link": "https://bbs.nga.cn/read.php?tid=46601882",
-      "replies": 128,
-      "author": "Tsukumoyarei",
       "lastPost": 0
     },
     {
@@ -82,6 +106,14 @@
       "link": "https://bbs.nga.cn/read.php?tid=47635784",
       "replies": 92,
       "author": "UID:66304575",
+      "lastPost": 0
+    },
+    {
+      "title": "[灰泥氵] [记录氵] 避免记忆力老年化而作的豆芽时期回忆录",
+      "tid": 47848090,
+      "link": "https://bbs.nga.cn/read.php?tid=47848090",
+      "replies": 72,
+      "author": "喵喵喵肉",
       "lastPost": 0
     },
     {
@@ -109,72 +141,32 @@
       "lastPost": 0
     },
     {
-      "title": "[bug?]解限CBB四人本，组齐四个人还要预约服务器进本",
-      "tid": 48044228,
-      "link": "https://bbs.nga.cn/read.php?tid=48044228",
-      "replies": 25,
-      "author": "异瞳之观测者",
+      "title": "[同人创作]用沙雕抽象网游文的形式打开ff14",
+      "tid": 47733309,
+      "link": "https://bbs.nga.cn/read.php?tid=47733309",
+      "replies": 36,
+      "author": "轻柠檬可乐",
       "lastPost": 0
     },
     {
-      "title": "体型对接线到底有没有影响",
-      "tid": 48041566,
-      "link": "https://bbs.nga.cn/read.php?tid=48041566",
-      "replies": 25,
-      "author": "云尼拿绵绵冰",
+      "title": "[bug?]解限CBB四人本，组齐四个人还要预约服务器进本",
+      "tid": 48044228,
+      "link": "https://bbs.nga.cn/read.php?tid=48044228",
+      "replies": 28,
+      "author": "异瞳之观测者",
       "lastPost": 0
     },
     {
       "title": "各区服狩猎车开始大规模撞车了？",
       "tid": 48032529,
       "link": "https://bbs.nga.cn/read.php?tid=48032529",
-      "replies": 24,
+      "replies": 27,
       "author": "awereg",
-      "lastPost": 0
-    },
-    {
-      "title": "[氵一贴] 技能速度和咏唱速度疑似合并？",
-      "tid": 48040434,
-      "link": "https://bbs.nga.cn/read.php?tid=48040434",
-      "replies": 21,
-      "author": "nubsih",
-      "lastPost": 0
-    },
-    {
-      "title": "鸟区绝伊甸从零进度队6=2d2d4",
-      "tid": 47940485,
-      "link": "https://bbs.nga.cn/read.php?tid=47940485",
-      "replies": 20,
-      "author": "钥匙chiave",
-      "lastPost": 0
-    },
-    {
-      "title": "维护的那几天在日服打纷争前线和国服真的感觉是两个模式",
-      "tid": 48036572,
-      "link": "https://bbs.nga.cn/read.php?tid=48036572",
-      "replies": 20,
-      "author": "mengliul",
-      "lastPost": 0
-    },
-    {
-      "title": "[闲聊杂谈] 登录和跨服28合1改进建议",
-      "tid": 48040996,
-      "link": "https://bbs.nga.cn/read.php?tid=48040996",
-      "replies": 19,
-      "author": "altauro_黑雷",
       "lastPost": 0
     }
   ],
   "data": [
     {
-      "title": "[安科]失忆芝诺斯在某处做冒险者是否搞错了什么~长草期的佐斯去交界地旅行",
-      "tid": 44588478,
-      "link": "https://bbs.nga.cn/read.php?tid=44588478",
-      "replies": 1727,
-      "author": "异瞳之观测者",
-      "lastPost": 0
-    },
-    {
       "title": "[记录贴] 开个帖子记录一下剧情",
       "tid": 40038249,
       "link": "https://bbs.nga.cn/read.php?tid=40038249",
@@ -194,8 +186,32 @@
       "title": "[集中][7.5-8.0前]交友/导师/通讯贝/萌新招待集中帖(单开贴无理由锁定)",
       "tid": 46663508,
       "link": "https://bbs.nga.cn/read.php?tid=46663508",
-      "replies": 807,
+      "replies": 808,
       "author": "PirateSlime",
+      "lastPost": 0
+    },
+    {
+      "title": "[记录]狒相关乱七八糟的综合记录",
+      "tid": 45996085,
+      "link": "https://bbs.nga.cn/read.php?tid=45996085",
+      "replies": 510,
+      "author": "异瞳之观测者",
+      "lastPost": 0
+    },
+    {
+      "title": "[自记]鸟区艾欧泽亚行迹",
+      "tid": 42746566,
+      "link": "https://bbs.nga.cn/read.php?tid=42746566",
+      "replies": 295,
+      "author": "泠峰峰峰",
+      "lastPost": 0
+    },
+    {
+      "title": "[卧槽恶俗啊安科][随时提桶]远敏们似乎是在做各职业风俗评鉴指南的样子",
+      "tid": 47472831,
+      "link": "https://bbs.nga.cn/read.php?tid=47472831",
+      "replies": 282,
+      "author": "人造花",
       "lastPost": 0
     },
     {
@@ -210,15 +226,31 @@
       "title": "盗火 8.0零式招募坦克 ，近战， 远敏， 治疗四个位置队员。6=2",
       "tid": 47477282,
       "link": "https://bbs.nga.cn/read.php?tid=47477282",
-      "replies": 219,
+      "replies": 220,
       "author": "艾斯丁Astin",
+      "lastPost": 0
+    },
+    {
+      "title": "堆堆 大概是什么都有的自嗨楼？",
+      "tid": 45027959,
+      "link": "https://bbs.nga.cn/read.php?tid=45027959",
+      "replies": 212,
+      "author": "盐巴寒",
+      "lastPost": 0
+    },
+    {
+      "title": "[同人创作] 你可能不认识我但是你说不定看过我画的阿卡狄亚同人",
+      "tid": 45073918,
+      "link": "https://bbs.nga.cn/read.php?tid=45073918",
+      "replies": 165,
+      "author": "水白巴",
       "lastPost": 0
     },
     {
       "title": "[氵一贴]有些好奇大家选择现在住的这个房子的理由",
       "tid": 48022645,
       "link": "https://bbs.nga.cn/read.php?tid=48022645",
-      "replies": 148,
+      "replies": 150,
       "author": "fffxiaohe",
       "lastPost": 0
     },
@@ -226,16 +258,8 @@
       "title": "什么时候把卖卤味写黄雯的那些也杀了",
       "tid": 48033756,
       "link": "https://bbs.nga.cn/read.php?tid=48033756",
-      "replies": 147,
+      "replies": 148,
       "author": "#anony_2222ecb1057fd97413b654ba0de98d72",
-      "lastPost": 0
-    },
-    {
-      "title": "[记录氵] [回忆贴] 我玩国际服完全出自自愿(迫真)",
-      "tid": 46601882,
-      "link": "https://bbs.nga.cn/read.php?tid=46601882",
-      "replies": 128,
-      "author": "Tsukumoyarei",
       "lastPost": 0
     },
     {
@@ -244,6 +268,14 @@
       "link": "https://bbs.nga.cn/read.php?tid=47635784",
       "replies": 92,
       "author": "UID:66304575",
+      "lastPost": 0
+    },
+    {
+      "title": "[灰泥氵] [记录氵] 避免记忆力老年化而作的豆芽时期回忆录",
+      "tid": 47848090,
+      "link": "https://bbs.nga.cn/read.php?tid=47848090",
+      "replies": 72,
+      "author": "喵喵喵肉",
       "lastPost": 0
     },
     {
@@ -271,59 +303,27 @@
       "lastPost": 0
     },
     {
-      "title": "[bug?]解限CBB四人本，组齐四个人还要预约服务器进本",
-      "tid": 48044228,
-      "link": "https://bbs.nga.cn/read.php?tid=48044228",
-      "replies": 25,
-      "author": "异瞳之观测者",
+      "title": "[同人创作]用沙雕抽象网游文的形式打开ff14",
+      "tid": 47733309,
+      "link": "https://bbs.nga.cn/read.php?tid=47733309",
+      "replies": 36,
+      "author": "轻柠檬可乐",
       "lastPost": 0
     },
     {
-      "title": "体型对接线到底有没有影响",
-      "tid": 48041566,
-      "link": "https://bbs.nga.cn/read.php?tid=48041566",
-      "replies": 25,
-      "author": "云尼拿绵绵冰",
+      "title": "[bug?]解限CBB四人本，组齐四个人还要预约服务器进本",
+      "tid": 48044228,
+      "link": "https://bbs.nga.cn/read.php?tid=48044228",
+      "replies": 28,
+      "author": "异瞳之观测者",
       "lastPost": 0
     },
     {
       "title": "各区服狩猎车开始大规模撞车了？",
       "tid": 48032529,
       "link": "https://bbs.nga.cn/read.php?tid=48032529",
-      "replies": 24,
+      "replies": 27,
       "author": "awereg",
-      "lastPost": 0
-    },
-    {
-      "title": "[氵一贴] 技能速度和咏唱速度疑似合并？",
-      "tid": 48040434,
-      "link": "https://bbs.nga.cn/read.php?tid=48040434",
-      "replies": 21,
-      "author": "nubsih",
-      "lastPost": 0
-    },
-    {
-      "title": "鸟区绝伊甸从零进度队6=2d2d4",
-      "tid": 47940485,
-      "link": "https://bbs.nga.cn/read.php?tid=47940485",
-      "replies": 20,
-      "author": "钥匙chiave",
-      "lastPost": 0
-    },
-    {
-      "title": "维护的那几天在日服打纷争前线和国服真的感觉是两个模式",
-      "tid": 48036572,
-      "link": "https://bbs.nga.cn/read.php?tid=48036572",
-      "replies": 20,
-      "author": "mengliul",
-      "lastPost": 0
-    },
-    {
-      "title": "[闲聊杂谈] 登录和跨服28合1改进建议",
-      "tid": 48040996,
-      "link": "https://bbs.nga.cn/read.php?tid=48040996",
-      "replies": 19,
-      "author": "altauro_黑雷",
       "lastPost": 0
     }
   ]
