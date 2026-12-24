@@ -1,17 +1,9 @@
 {
   "success": true,
   "source": "https://bbs.nga.cn/thread.php?fid=-362960",
-  "lastUpdated": "2026-12-23T20:20:00.352Z",
+  "lastUpdated": "2026-12-24T00:34:45.792Z",
   "count": 20,
   "posts": [
-    {
-      "title": "[自嗨安科][混邪职业文学]换乘恋爱·艾欧泽亚季",
-      "tid": 42180352,
-      "link": "https://bbs.nga.cn/read.php?tid=42180352",
-      "replies": 4136,
-      "author": "作恶的杏子",
-      "lastPost": 0
-    },
     {
       "title": "[安科]失忆芝诺斯在某处做冒险者是否搞错了什么~法环交界地之旅",
       "tid": 44588478,
@@ -34,14 +26,6 @@
       "link": "https://bbs.nga.cn/read.php?tid=15174128",
       "replies": 528,
       "author": "阿布evo",
-      "lastPost": 0
-    },
-    {
-      "title": "[自嗨安科][黑召中心]什么叫失忆后和死对头谈上了？",
-      "tid": 47414568,
-      "link": "https://bbs.nga.cn/read.php?tid=47414568",
-      "replies": 387,
-      "author": "原型洛浦肯",
       "lastPost": 0
     },
     {
@@ -162,19 +146,27 @@
       "link": "https://bbs.nga.cn/read.php?tid=47404229",
       "replies": 71,
       "author": "Awiten",
+      "lastPost": 0
+    },
+    {
+      "title": "公主本人来澄清了(x)",
+      "tid": 48131797,
+      "link": "https://bbs.nga.cn/read.php?tid=48131797",
+      "replies": 54,
+      "author": "东海hachimi",
+      "lastPost": 0
+    },
+    {
+      "title": "亿眼盯帧：识图解析8.0的副本、地图和大陆船",
+      "tid": 48023674,
+      "link": "https://bbs.nga.cn/read.php?tid=48023674",
+      "replies": 50,
+      "author": "。YHW",
       "lastPost": 0
     }
   ],
   "data": [
     {
-      "title": "[自嗨安科][混邪职业文学]换乘恋爱·艾欧泽亚季",
-      "tid": 42180352,
-      "link": "https://bbs.nga.cn/read.php?tid=42180352",
-      "replies": 4136,
-      "author": "作恶的杏子",
-      "lastPost": 0
-    },
-    {
       "title": "[安科]失忆芝诺斯在某处做冒险者是否搞错了什么~法环交界地之旅",
       "tid": 44588478,
       "link": "https://bbs.nga.cn/read.php?tid=44588478",
@@ -196,14 +188,6 @@
       "link": "https://bbs.nga.cn/read.php?tid=15174128",
       "replies": 528,
       "author": "阿布evo",
-      "lastPost": 0
-    },
-    {
-      "title": "[自嗨安科][黑召中心]什么叫失忆后和死对头谈上了？",
-      "tid": 47414568,
-      "link": "https://bbs.nga.cn/read.php?tid=47414568",
-      "replies": 387,
-      "author": "原型洛浦肯",
       "lastPost": 0
     },
     {
@@ -324,6 +308,22 @@
       "link": "https://bbs.nga.cn/read.php?tid=47404229",
       "replies": 71,
       "author": "Awiten",
+      "lastPost": 0
+    },
+    {
+      "title": "公主本人来澄清了(x)",
+      "tid": 48131797,
+      "link": "https://bbs.nga.cn/read.php?tid=48131797",
+      "replies": 54,
+      "author": "东海hachimi",
+      "lastPost": 0
+    },
+    {
+      "title": "亿眼盯帧：识图解析8.0的副本、地图和大陆船",
+      "tid": 48023674,
+      "link": "https://bbs.nga.cn/read.php?tid=48023674",
+      "replies": 50,
+      "author": "。YHW",
       "lastPost": 0
     }
   ]
