@@ -1,30 +1,14 @@
 {
   "success": true,
   "source": "https://bbs.nga.cn/thread.php?fid=-362960",
-  "lastUpdated": "2026-12-27T13:45:47.860Z",
+  "lastUpdated": "2026-12-27T18:39:24.448Z",
   "count": 20,
   "posts": [
-    {
-      "title": "[自嗨安科][混邪职业文学]换乘恋爱·艾欧泽亚季",
-      "tid": 42180352,
-      "link": "https://bbs.nga.cn/read.php?tid=42180352",
-      "replies": 4145,
-      "author": "作恶的杏子",
-      "lastPost": 0
-    },
-    {
-      "title": "[记录水] 今天也在当阿泽姆行善积德",
-      "tid": 32328466,
-      "link": "https://bbs.nga.cn/read.php?tid=32328466",
-      "replies": 1789,
-      "author": "赤鸢千鸣",
-      "lastPost": 0
-    },
     {
       "title": "[安科]失忆芝诺斯在某处做冒险者是否搞错了什么~法环交界地之旅",
       "tid": 44588478,
       "link": "https://bbs.nga.cn/read.php?tid=44588478",
-      "replies": 1780,
+      "replies": 1782,
       "author": "异瞳之观测者",
       "lastPost": 0
     },
@@ -37,6 +21,14 @@
       "lastPost": 0
     },
     {
+      "title": "[自嗨安科][黑召中心]什么叫失忆后和死对头谈上了？",
+      "tid": 47414568,
+      "link": "https://bbs.nga.cn/read.php?tid=47414568",
+      "replies": 393,
+      "author": "原型洛浦肯",
+      "lastPost": 0
+    },
+    {
       "title": "[自记]鸟区艾欧泽亚行迹",
       "tid": 42746566,
       "link": "https://bbs.nga.cn/read.php?tid=42746566",
@@ -45,11 +37,11 @@
       "lastPost": 0
     },
     {
-      "title": "什么时候把卖卤味写黄雯的那些也杀了",
-      "tid": 48033756,
-      "link": "https://bbs.nga.cn/read.php?tid=48033756",
-      "replies": 226,
-      "author": "#anony_2222ecb1057fd97413b654ba0de98d72",
+      "title": "[幻想科技] 做了个不依赖游戏启动的全图鉴幻化搭配软件，基本还原了游戏模型试穿效果",
+      "tid": 47863002,
+      "link": "https://bbs.nga.cn/read.php?tid=47863002",
+      "replies": 218,
+      "author": "Kiyato",
       "lastPost": 0
     },
     {
@@ -58,14 +50,6 @@
       "link": "https://bbs.nga.cn/read.php?tid=45027959",
       "replies": 217,
       "author": "盐巴寒",
-      "lastPost": 0
-    },
-    {
-      "title": "[陆行鸟/鸟区] 分享鸟区各绝本大群 - 神兵/巴哈/绝亚/龙诗/绝欧/伊甸/妖星",
-      "tid": 46860670,
-      "link": "https://bbs.nga.cn/read.php?tid=46860670",
-      "replies": 189,
-      "author": "RinYmaoka",
       "lastPost": 0
     },
     {
@@ -106,14 +90,6 @@
       "link": "https://bbs.nga.cn/read.php?tid=47718496",
       "replies": 117,
       "author": "拉文克劳的魔法书",
-      "lastPost": 0
-    },
-    {
-      "title": "[混邪安科][银趴乱炖]不XXOO就去死",
-      "tid": 46980616,
-      "link": "https://bbs.nga.cn/read.php?tid=46980616",
-      "replies": 108,
-      "author": "路过被创好无助",
       "lastPost": 0
     },
     {
@@ -162,31 +138,39 @@
       "link": "https://bbs.nga.cn/read.php?tid=48023674",
       "replies": 52,
       "author": "。YHW",
+      "lastPost": 0
+    },
+    {
+      "title": "[图楼]自己的安科/oc插画存档",
+      "tid": 46015493,
+      "link": "https://bbs.nga.cn/read.php?tid=46015493",
+      "replies": 51,
+      "author": "异瞳之观测者",
+      "lastPost": 0
+    },
+    {
+      "title": "[神秘记录氵]每天带芝诺斯去某地睡三分钟",
+      "tid": 47983132,
+      "link": "https://bbs.nga.cn/read.php?tid=47983132",
+      "replies": 44,
+      "author": "异瞳之观测者",
+      "lastPost": 0
+    },
+    {
+      "title": "这个游戏的宇宙观到底是怎样的？所谓“世界”和“宇宙”两者之间到底是啥关系？",
+      "tid": 46716986,
+      "link": "https://bbs.nga.cn/read.php?tid=46716986",
+      "replies": 44,
+      "author": "RemindfulOne",
       "lastPost": 0
     }
   ],
   "data": [
     {
-      "title": "[自嗨安科][混邪职业文学]换乘恋爱·艾欧泽亚季",
-      "tid": 42180352,
-      "link": "https://bbs.nga.cn/read.php?tid=42180352",
-      "replies": 4145,
-      "author": "作恶的杏子",
-      "lastPost": 0
-    },
-    {
-      "title": "[记录水] 今天也在当阿泽姆行善积德",
-      "tid": 32328466,
-      "link": "https://bbs.nga.cn/read.php?tid=32328466",
-      "replies": 1789,
-      "author": "赤鸢千鸣",
-      "lastPost": 0
-    },
-    {
       "title": "[安科]失忆芝诺斯在某处做冒险者是否搞错了什么~法环交界地之旅",
       "tid": 44588478,
       "link": "https://bbs.nga.cn/read.php?tid=44588478",
-      "replies": 1780,
+      "replies": 1782,
       "author": "异瞳之观测者",
       "lastPost": 0
     },
@@ -199,6 +183,14 @@
       "lastPost": 0
     },
     {
+      "title": "[自嗨安科][黑召中心]什么叫失忆后和死对头谈上了？",
+      "tid": 47414568,
+      "link": "https://bbs.nga.cn/read.php?tid=47414568",
+      "replies": 393,
+      "author": "原型洛浦肯",
+      "lastPost": 0
+    },
+    {
       "title": "[自记]鸟区艾欧泽亚行迹",
       "tid": 42746566,
       "link": "https://bbs.nga.cn/read.php?tid=42746566",
@@ -207,11 +199,11 @@
       "lastPost": 0
     },
     {
-      "title": "什么时候把卖卤味写黄雯的那些也杀了",
-      "tid": 48033756,
-      "link": "https://bbs.nga.cn/read.php?tid=48033756",
-      "replies": 226,
-      "author": "#anony_2222ecb1057fd97413b654ba0de98d72",
+      "title": "[幻想科技] 做了个不依赖游戏启动的全图鉴幻化搭配软件，基本还原了游戏模型试穿效果",
+      "tid": 47863002,
+      "link": "https://bbs.nga.cn/read.php?tid=47863002",
+      "replies": 218,
+      "author": "Kiyato",
       "lastPost": 0
     },
     {
@@ -220,14 +212,6 @@
       "link": "https://bbs.nga.cn/read.php?tid=45027959",
       "replies": 217,
       "author": "盐巴寒",
-      "lastPost": 0
-    },
-    {
-      "title": "[陆行鸟/鸟区] 分享鸟区各绝本大群 - 神兵/巴哈/绝亚/龙诗/绝欧/伊甸/妖星",
-      "tid": 46860670,
-      "link": "https://bbs.nga.cn/read.php?tid=46860670",
-      "replies": 189,
-      "author": "RinYmaoka",
       "lastPost": 0
     },
     {
@@ -268,14 +252,6 @@
       "link": "https://bbs.nga.cn/read.php?tid=47718496",
       "replies": 117,
       "author": "拉文克劳的魔法书",
-      "lastPost": 0
-    },
-    {
-      "title": "[混邪安科][银趴乱炖]不XXOO就去死",
-      "tid": 46980616,
-      "link": "https://bbs.nga.cn/read.php?tid=46980616",
-      "replies": 108,
-      "author": "路过被创好无助",
       "lastPost": 0
     },
     {
@@ -324,6 +300,30 @@
       "link": "https://bbs.nga.cn/read.php?tid=48023674",
       "replies": 52,
       "author": "。YHW",
+      "lastPost": 0
+    },
+    {
+      "title": "[图楼]自己的安科/oc插画存档",
+      "tid": 46015493,
+      "link": "https://bbs.nga.cn/read.php?tid=46015493",
+      "replies": 51,
+      "author": "异瞳之观测者",
+      "lastPost": 0
+    },
+    {
+      "title": "[神秘记录氵]每天带芝诺斯去某地睡三分钟",
+      "tid": 47983132,
+      "link": "https://bbs.nga.cn/read.php?tid=47983132",
+      "replies": 44,
+      "author": "异瞳之观测者",
+      "lastPost": 0
+    },
+    {
+      "title": "这个游戏的宇宙观到底是怎样的？所谓“世界”和“宇宙”两者之间到底是啥关系？",
+      "tid": 46716986,
+      "link": "https://bbs.nga.cn/read.php?tid=46716986",
+      "replies": 44,
+      "author": "RemindfulOne",
       "lastPost": 0
     }
   ]
