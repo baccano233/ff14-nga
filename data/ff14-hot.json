@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "https://bbs.nga.cn/thread.php?fid=-362960",
-  "lastUpdated": "2026-12-29T19:26:12.181Z",
+  "lastUpdated": "2026-12-30T00:53:24.832Z",
   "count": 20,
   "posts": [
     {
@@ -42,14 +42,6 @@
       "link": "https://bbs.nga.cn/read.php?tid=47472831",
       "replies": 325,
       "author": "人造花",
-      "lastPost": 0
-    },
-    {
-      "title": "[自记]鸟区艾欧泽亚行迹",
-      "tid": 42746566,
-      "link": "https://bbs.nga.cn/read.php?tid=42746566",
-      "replies": 323,
-      "author": "泠峰峰峰",
       "lastPost": 0
     },
     {
@@ -160,8 +152,16 @@
       "title": "四人本奶妈是白魔的话，t要怎么开减伤啊？",
       "tid": 48179823,
       "link": "https://bbs.nga.cn/read.php?tid=48179823",
-      "replies": 68,
+      "replies": 73,
       "author": "识别雨",
+      "lastPost": 0
+    },
+    {
+      "title": "[氵一贴] 媒体试玩情报将于1月28日解禁",
+      "tid": 48130490,
+      "link": "https://bbs.nga.cn/read.php?tid=48130490",
+      "replies": 62,
+      "author": "Bearmart",
       "lastPost": 0
     }
   ],
@@ -207,14 +207,6 @@
       "lastPost": 0
     },
     {
-      "title": "[自记]鸟区艾欧泽亚行迹",
-      "tid": 42746566,
-      "link": "https://bbs.nga.cn/read.php?tid=42746566",
-      "replies": 323,
-      "author": "泠峰峰峰",
-      "lastPost": 0
-    },
-    {
       "title": "[闲聊杂谈]所以mmo到底为什么凉了",
       "tid": 47897451,
       "link": "https://bbs.nga.cn/read.php?tid=47897451",
@@ -322,8 +314,16 @@
       "title": "四人本奶妈是白魔的话，t要怎么开减伤啊？",
       "tid": 48179823,
       "link": "https://bbs.nga.cn/read.php?tid=48179823",
-      "replies": 68,
+      "replies": 73,
       "author": "识别雨",
+      "lastPost": 0
+    },
+    {
+      "title": "[氵一贴] 媒体试玩情报将于1月28日解禁",
+      "tid": 48130490,
+      "link": "https://bbs.nga.cn/read.php?tid=48130490",
+      "replies": 62,
+      "author": "Bearmart",
       "lastPost": 0
     }
   ]
