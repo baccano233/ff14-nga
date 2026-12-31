@@ -1,22 +1,14 @@
 {
   "success": true,
   "source": "https://bbs.nga.cn/thread.php?fid=-362960",
-  "lastUpdated": "2026-12-30T21:34:20.198Z",
+  "lastUpdated": "2026-12-31T02:03:16.919Z",
   "count": 20,
   "posts": [
-    {
-      "title": "[完结安科][BG向公路安科]路痴黑白魔能在第五星历阻止洪水吗(更新：白魔引入完)",
-      "tid": 35418052,
-      "link": "https://bbs.nga.cn/read.php?tid=35418052",
-      "replies": 4187,
-      "author": "林汝夕",
-      "lastPost": 0
-    },
     {
       "title": "[自嗨安科][混邪职业文学]换乘恋爱·艾欧泽亚季",
       "tid": 42180352,
       "link": "https://bbs.nga.cn/read.php?tid=42180352",
-      "replies": 4154,
+      "replies": 4155,
       "author": "作恶的杏子",
       "lastPost": 0
     },
@@ -34,6 +26,14 @@
       "link": "https://bbs.nga.cn/read.php?tid=46663508",
       "replies": 898,
       "author": "PirateSlime",
+      "lastPost": 0
+    },
+    {
+      "title": "[赛博就诊] [自嗨安科] 占星术士似乎是在做恋爱占卜的样子～贤者的场合，是阴谋、是算计、是……？！～",
+      "tid": 46068125,
+      "link": "https://bbs.nga.cn/read.php?tid=46068125",
+      "replies": 895,
+      "author": "人造花",
       "lastPost": 0
     },
     {
@@ -74,6 +74,14 @@
       "link": "https://bbs.nga.cn/read.php?tid=45027959",
       "replies": 217,
       "author": "盐巴寒",
+      "lastPost": 0
+    },
+    {
+      "title": "好像一直没人发外网前天的技改泄露",
+      "tid": 47592234,
+      "link": "https://bbs.nga.cn/read.php?tid=47592234",
+      "replies": 191,
+      "author": "cherylcho",
       "lastPost": 0
     },
     {
@@ -154,31 +162,15 @@
       "link": "https://bbs.nga.cn/read.php?tid=48156357",
       "replies": 53,
       "author": "流水旋舞",
-      "lastPost": 0
-    },
-    {
-      "title": "这个游戏的宇宙观到底是怎样的？所谓“世界”和“宇宙”两者之间到底是啥关系？",
-      "tid": 46716986,
-      "link": "https://bbs.nga.cn/read.php?tid=46716986",
-      "replies": 51,
-      "author": "RemindfulOne",
       "lastPost": 0
     }
   ],
   "data": [
     {
-      "title": "[完结安科][BG向公路安科]路痴黑白魔能在第五星历阻止洪水吗(更新：白魔引入完)",
-      "tid": 35418052,
-      "link": "https://bbs.nga.cn/read.php?tid=35418052",
-      "replies": 4187,
-      "author": "林汝夕",
-      "lastPost": 0
-    },
-    {
       "title": "[自嗨安科][混邪职业文学]换乘恋爱·艾欧泽亚季",
       "tid": 42180352,
       "link": "https://bbs.nga.cn/read.php?tid=42180352",
-      "replies": 4154,
+      "replies": 4155,
       "author": "作恶的杏子",
       "lastPost": 0
     },
@@ -196,6 +188,14 @@
       "link": "https://bbs.nga.cn/read.php?tid=46663508",
       "replies": 898,
       "author": "PirateSlime",
+      "lastPost": 0
+    },
+    {
+      "title": "[赛博就诊] [自嗨安科] 占星术士似乎是在做恋爱占卜的样子～贤者的场合，是阴谋、是算计、是……？！～",
+      "tid": 46068125,
+      "link": "https://bbs.nga.cn/read.php?tid=46068125",
+      "replies": 895,
+      "author": "人造花",
       "lastPost": 0
     },
     {
@@ -236,6 +236,14 @@
       "link": "https://bbs.nga.cn/read.php?tid=45027959",
       "replies": 217,
       "author": "盐巴寒",
+      "lastPost": 0
+    },
+    {
+      "title": "好像一直没人发外网前天的技改泄露",
+      "tid": 47592234,
+      "link": "https://bbs.nga.cn/read.php?tid=47592234",
+      "replies": 191,
+      "author": "cherylcho",
       "lastPost": 0
     },
     {
@@ -316,14 +324,6 @@
       "link": "https://bbs.nga.cn/read.php?tid=48156357",
       "replies": 53,
       "author": "流水旋舞",
-      "lastPost": 0
-    },
-    {
-      "title": "这个游戏的宇宙观到底是怎样的？所谓“世界”和“宇宙”两者之间到底是啥关系？",
-      "tid": 46716986,
-      "link": "https://bbs.nga.cn/read.php?tid=46716986",
-      "replies": 51,
-      "author": "RemindfulOne",
       "lastPost": 0
     }
   ]
